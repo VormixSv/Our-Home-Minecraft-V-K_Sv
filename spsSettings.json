@@ -1,0 +1,13 @@
+{
+  "gameType": "ADVENTURE",
+  "difficulty": "PEACEFUL",
+  "difficultyLocked": false,
+  "cheats": true,
+  "invited": [
+    "d02ce854-e01d-4a68-a31b-77b9f3927c1e"
+  ],
+  "shareResourcePack": true,
+  "oppedPlayers": [
+    "6767366e-4665-4e2e-97cb-e5a916634f87"
+  ]
+}
